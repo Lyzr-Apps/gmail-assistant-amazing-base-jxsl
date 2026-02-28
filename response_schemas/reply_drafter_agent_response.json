@@ -1,0 +1,26 @@
+{
+  "agent_name": "Reply Drafter Agent",
+  "agent_id": "69a306719584b911c2613438",
+  "description": "Generates smart reply drafts for each email in a friendly-but-efficient tone, tailored to the email category and content",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "drafts": [
+      {
+        "id": "string",
+        "draftReply": "string",
+        "tone": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "drafts": [
+      {
+        "id": "sample string",
+        "draftReply": "sample string",
+        "tone": "sample string"
+      }
+    ]
+  }
+}

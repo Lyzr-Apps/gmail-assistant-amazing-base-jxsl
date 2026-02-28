@@ -1,0 +1,20 @@
+{
+  "agent_name": "Reply Sender Agent",
+  "agent_id": "69a306a0e6ad17493af399cd",
+  "description": "Sends the user-approved reply draft as a Gmail thread reply after the user reviews and optionally edits the draft",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "messageId": "string",
+    "threadId": "string",
+    "sentAt": "string"
+  },
+  "example_response": {
+    "status": "sample string",
+    "messageId": "sample string",
+    "threadId": "sample string",
+    "sentAt": "sample string"
+  }
+}

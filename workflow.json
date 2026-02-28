@@ -1,0 +1,55 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "email_manager",
+      "type": "Agent",
+      "label": "Email Workflow Manager",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "email_fetcher",
+      "type": "Agent",
+      "label": "Email Fetcher & Classifier Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "urgency_detector",
+      "type": "Agent",
+      "label": "Urgency Detector Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "reply_drafter",
+      "type": "Agent",
+      "label": "Reply Drafter Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "reply_sender",
+      "type": "Agent",
+      "label": "Reply Sender Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Processed Email Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    { "source": "input_node", "target": "email_manager" },
+    { "source": "email_manager", "target": "email_fetcher" },
+    { "source": "email_manager", "target": "urgency_detector" },
+    { "source": "email_manager", "target": "reply_drafter" },
+    { "source": "email_manager", "target": "reply_sender" },
+    { "source": "email_manager", "target": "output_node" },
+    { "source": "reply_sender", "target": "output_node" }
+  ]
+}

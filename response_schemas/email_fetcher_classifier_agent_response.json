@@ -1,0 +1,40 @@
+{
+  "agent_name": "Email Fetcher & Classifier Agent",
+  "agent_id": "69a30683235af8082e3d8ce8",
+  "description": "Fetches recent emails from Gmail and classifies each into one of five categories: Project, Technical, Administrative, External Outreach, Support/Customer",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "emails": [
+      {
+        "id": "string",
+        "threadId": "string",
+        "from": "string",
+        "to": "string",
+        "subject": "string",
+        "body": "string",
+        "snippet": "string",
+        "date": "string",
+        "category": "string"
+      }
+    ],
+    "totalFetched": "number"
+  },
+  "example_response": {
+    "emails": [
+      {
+        "id": "sample string",
+        "threadId": "sample string",
+        "from": "sample string",
+        "to": "sample string",
+        "subject": "sample string",
+        "body": "sample string",
+        "snippet": "sample string",
+        "date": "sample string",
+        "category": "sample string"
+      }
+    ],
+    "totalFetched": 0
+  }
+}

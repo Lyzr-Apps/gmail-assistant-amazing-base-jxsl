@@ -1,0 +1,26 @@
+{
+  "agent_name": "Urgency Detector Agent",
+  "agent_id": "69a3067148ec00882c2a197b",
+  "description": "Analyzes email content, sender context, and keywords to assign urgency level (Critical / High / Medium / Low) to each email",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "emails": [
+      {
+        "id": "string",
+        "urgency": "string",
+        "reason": "string"
+      }
+    ]
+  },
+  "example_response": {
+    "emails": [
+      {
+        "id": "sample string",
+        "urgency": "sample string",
+        "reason": "sample string"
+      }
+    ]
+  }
+}

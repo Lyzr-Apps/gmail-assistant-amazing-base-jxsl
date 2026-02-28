@@ -1,0 +1,70 @@
+{
+  "agent_name": "Email Workflow Manager",
+  "agent_id": "69a3069f9584b911c261343a",
+  "description": "Coordinates the fetch-classify-prioritize-draft pipeline; routes emails through sub-agents and aggregates categorized queues with priority rankings and draft responses",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "emails": [
+      {
+        "id": "string",
+        "threadId": "string",
+        "from": "string",
+        "to": "string",
+        "subject": "string",
+        "body": "string",
+        "snippet": "string",
+        "date": "string",
+        "category": "string",
+        "urgency": "string",
+        "draftReply": "string"
+      }
+    ],
+    "summary": {
+      "total": "number",
+      "critical": "number",
+      "high": "number",
+      "medium": "number",
+      "low": "number",
+      "byCategory": {
+        "project": "number",
+        "technical": "number",
+        "administrative": "number",
+        "externalOutreach": "number",
+        "supportCustomer": "number"
+      }
+    }
+  },
+  "example_response": {
+    "emails": [
+      {
+        "id": "sample string",
+        "threadId": "sample string",
+        "from": "sample string",
+        "to": "sample string",
+        "subject": "sample string",
+        "body": "sample string",
+        "snippet": "sample string",
+        "date": "sample string",
+        "category": "sample string",
+        "urgency": "sample string",
+        "draftReply": "sample string"
+      }
+    ],
+    "summary": {
+      "total": 0,
+      "critical": 0,
+      "high": 0,
+      "medium": 0,
+      "low": 0,
+      "byCategory": {
+        "project": 0,
+        "technical": 0,
+        "administrative": 0,
+        "externalOutreach": 0,
+        "supportCustomer": 0
+      }
+    }
+  }
+}
